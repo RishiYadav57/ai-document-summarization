@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Legal Text Summarizer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header>
+    <h1>Legal Text Summarizer</h1>
+    <nav>
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="{{ url_for('upload') }}">Upload Document</a>
+      <a href="{{ url_for('about') }}" class="active">About</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section style="text-align: center;">
+      <h2>Summarize Legal Documents Instantly</h2>
+      <p>Upload your legal PDFs or images and get concise, easy-to-understand summaries powered by AI.</p>
+      <a href="{{ url_for('upload') }}">
+        <button style="margin-top: 20px; font-size: 1rem;">Get Started</button>
+      </a>
+    </section>
+
+    <section style="margin-top: 50px; text-align: center;">
+      <h3>How It Works</h3>
+      <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-top: 20px;">
+        <div style="max-width: 250px;">
+          <img src="{{ url_for('static', filename='images/Untitled Design.jpg') }}" alt="Upload" width="100" />
+          <p><strong>Step 1:</strong> Upload a PDF or image of your legal document.</p>
+        </div>
+        <div style="max-width: 250px;">
+          <img src="{{ url_for('static', filename='images/Untitled Design.png') }}" alt="Analyze" width="100" />
+          <p><strong>Step 2:</strong> Our AI extracts and analyzes the text.</p>
+        </div>
+        <div style="max-width: 250px;">
+          <img src="{{ url_for('static', filename='images/Gemini_Generated_Image_m54ikam54ikam54i.png') }}" alt="Summary" width="100" />
+          <p><strong>Step 3:</strong> View the summarized result instantly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top: 60px; text-align: center; max-width: 900px; margin-left: auto; margin-right: auto;">
+      <h3>Features</h3>
+      <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; margin-top: 20px;">
+        <div style="flex: 1; min-width: 220px; padding: 10px;">
+          <h4>Fast & Accurate</h4>
+          <p>Get summaries within seconds with high accuracy using advanced AI models.</p>
+        </div>
+        <div style="flex: 1; min-width: 220px; padding: 10px;">
+          <h4>Supports PDF & Images</h4>
+          <p>Upload scanned documents or digital PDFs – our AI handles both seamlessly.</p>
+        </div>
+        <div style="flex: 1; min-width: 220px; padding: 10px;">
+          <h4>User-Friendly Interface</h4>
+          <p>Easy to upload, read, and download summaries. No technical skills required.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top: 60px; background-color: #f5f5f5; padding: 40px 20px; max-width: 900px; margin-left: auto; margin-right: auto; border-radius: 8px;">
+      <h3 style="text-align: center;">What Our Users Say</h3>
+      <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; margin-top: 30px;">
+        <blockquote style="flex: 1; min-width: 250px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 6px rgba(0,0,0,0.1);">
+          <p>“This tool saved me hours in reading complex contracts. The summaries are concise and clear!”</p>
+          <footer>— Jane D., Legal Consultant</footer>
+        </blockquote>
+        <blockquote style="flex: 1; min-width: 250px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 6px rgba(0,0,0,0.1);">
+          <p>“Uploading scanned documents was super easy and the results were impressive. Highly recommend!”</p>
+          <footer>— Mark S., Paralegal</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section style="margin-top: 60px; max-width: 700px; margin-left: auto; margin-right: auto;">
+      <h3>Frequently Asked Questions</h3>
+      <details style="margin-bottom: 15px;">
+        <summary><strong>What types of files can I upload?</strong></summary>
+        <p>You can upload PDF files and image formats such as PNG, JPG, and JPEG.</p>
+      </details>
+      <details style="margin-bottom: 15px;">
+        <summary><strong>Is my data secure?</strong></summary>
+        <p>Yes, we prioritize your privacy. Uploaded documents are processed securely and are not stored permanently.</p>
+      </details>
+      <details style="margin-bottom: 15px;">
+        <summary><strong>How long does the summary take?</strong></summary>
+        <p>Summaries are generated almost instantly, typically within a few seconds.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer id="contact" style="background-color: #222; color: #eee; padding: 20px 0; margin-top: 50px; text-align: center; font-family: Arial, sans-serif;">
+    <div style="max-width: 900px; margin: auto; padding: 0 20px;">
+      <h3>Contact Us</h3>
+      <p>Email: <a href="mailto:support@legaltextsummarizer.com" style="color: #4CAF50; text-decoration: none;">support@legaltextsummarizer.com</a></p>
+      <p>Phone: +1 (123) 456-7890</p>
+      <p>Address: HYDERABAD, INDIA</p>
+
+      <div style="margin-top: 15px;">
+        <a href="#" style="margin: 0 10px; color: #eee; text-decoration: none;">Facebook</a> |
+        <a href="#" style="margin: 0 10px; color: #eee; text-decoration: none;">Twitter</a> |
+        <a href="#" style="margin: 0 10px; color: #eee; text-decoration: none;">LinkedIn</a>
+      </div>
+
+      <p style="margin-top: 20px; font-size: 0.9rem;">&copy; 2025 Legal Text Summarizer. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About - Legal Text Summarizer</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header>
+    <h1>Legal Text Summarizer</h1>
+    <nav>
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="{{ url_for('upload') }}">Upload</a>
+      <a href="{{ url_for('about') }}" class="active">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>About This Project</h2>
+      <p>
+        The Legal Text Summarizer is a web application designed to help users quickly extract key information from lengthy legal documents.
+        You can upload PDF files or images containing legal text, and the app uses Optical Character Recognition (OCR) and text extraction techniques
+        to summarize the content.
+      </p>
+
+      <h3>Features</h3>
+      <ul>
+        <li>Upload PDFs or images for text extraction</li>
+        <li>Automatic summarization of the uploaded legal text</li>
+        <li>User-friendly interface for easy interaction</li>
+        <li>Open-source and extensible for future improvements</li>
+      </ul>
+
+      <h3>How It Works</h3>
+      <p>
+        PDFs are processed using PyMuPDF to extract textual content, while images are processed using Tesseract OCR for text recognition.
+        Once the text is extracted, the application generates a concise summary to help users understand the key points without reading the entire document.
+      </p>
+
+      <h3>Technologies Used</h3>
+      <ul>
+        <li>Python Flask framework for the backend</li>
+        <li>PyMuPDF for PDF text extraction</li>
+        <li>Pytesseract for Optical Character Recognition (OCR)</li>
+        <li>Pillow for image processing</li>
+        <li>HTML, CSS for the frontend</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
